@@ -1,0 +1,17 @@
+/Users/gleb/Projects/SmartWardrobe/src/SmartWardrobe.Infrastructure/bin/Debug/net8.0/SmartWardrobe.Infrastructure.deps.json
+/Users/gleb/Projects/SmartWardrobe/src/SmartWardrobe.Infrastructure/bin/Debug/net8.0/SmartWardrobe.Infrastructure.dll
+/Users/gleb/Projects/SmartWardrobe/src/SmartWardrobe.Infrastructure/bin/Debug/net8.0/SmartWardrobe.Infrastructure.pdb
+/Users/gleb/Projects/SmartWardrobe/src/SmartWardrobe.Infrastructure/bin/Debug/net8.0/SmartWardrobe.Application.dll
+/Users/gleb/Projects/SmartWardrobe/src/SmartWardrobe.Infrastructure/bin/Debug/net8.0/SmartWardrobe.Domain.dll
+/Users/gleb/Projects/SmartWardrobe/src/SmartWardrobe.Infrastructure/bin/Debug/net8.0/SmartWardrobe.Application.pdb
+/Users/gleb/Projects/SmartWardrobe/src/SmartWardrobe.Infrastructure/bin/Debug/net8.0/SmartWardrobe.Domain.pdb
+/Users/gleb/Projects/SmartWardrobe/src/SmartWardrobe.Infrastructure/obj/Debug/net8.0/SmartWardrobe.Infrastructure.csproj.AssemblyReference.cache
+/Users/gleb/Projects/SmartWardrobe/src/SmartWardrobe.Infrastructure/obj/Debug/net8.0/SmartWardrobe.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/Users/gleb/Projects/SmartWardrobe/src/SmartWardrobe.Infrastructure/obj/Debug/net8.0/SmartWardrobe.Infrastructure.AssemblyInfoInputs.cache
+/Users/gleb/Projects/SmartWardrobe/src/SmartWardrobe.Infrastructure/obj/Debug/net8.0/SmartWardrobe.Infrastructure.AssemblyInfo.cs
+/Users/gleb/Projects/SmartWardrobe/src/SmartWardrobe.Infrastructure/obj/Debug/net8.0/SmartWardrobe.Infrastructure.csproj.CoreCompileInputs.cache
+/Users/gleb/Projects/SmartWardrobe/src/SmartWardrobe.Infrastructure/obj/Debug/net8.0/SmartWar.D91DA848.Up2Date
+/Users/gleb/Projects/SmartWardrobe/src/SmartWardrobe.Infrastructure/obj/Debug/net8.0/SmartWardrobe.Infrastructure.dll
+/Users/gleb/Projects/SmartWardrobe/src/SmartWardrobe.Infrastructure/obj/Debug/net8.0/refint/SmartWardrobe.Infrastructure.dll
+/Users/gleb/Projects/SmartWardrobe/src/SmartWardrobe.Infrastructure/obj/Debug/net8.0/SmartWardrobe.Infrastructure.pdb
+/Users/gleb/Projects/SmartWardrobe/src/SmartWardrobe.Infrastructure/obj/Debug/net8.0/ref/SmartWardrobe.Infrastructure.dll

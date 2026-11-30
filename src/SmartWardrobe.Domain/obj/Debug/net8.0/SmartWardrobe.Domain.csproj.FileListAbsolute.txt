@@ -1,0 +1,11 @@
+/Users/gleb/Projects/SmartWardrobe/src/SmartWardrobe.Domain/bin/Debug/net8.0/SmartWardrobe.Domain.deps.json
+/Users/gleb/Projects/SmartWardrobe/src/SmartWardrobe.Domain/bin/Debug/net8.0/SmartWardrobe.Domain.dll
+/Users/gleb/Projects/SmartWardrobe/src/SmartWardrobe.Domain/bin/Debug/net8.0/SmartWardrobe.Domain.pdb
+/Users/gleb/Projects/SmartWardrobe/src/SmartWardrobe.Domain/obj/Debug/net8.0/SmartWardrobe.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/Users/gleb/Projects/SmartWardrobe/src/SmartWardrobe.Domain/obj/Debug/net8.0/SmartWardrobe.Domain.AssemblyInfoInputs.cache
+/Users/gleb/Projects/SmartWardrobe/src/SmartWardrobe.Domain/obj/Debug/net8.0/SmartWardrobe.Domain.AssemblyInfo.cs
+/Users/gleb/Projects/SmartWardrobe/src/SmartWardrobe.Domain/obj/Debug/net8.0/SmartWardrobe.Domain.csproj.CoreCompileInputs.cache
+/Users/gleb/Projects/SmartWardrobe/src/SmartWardrobe.Domain/obj/Debug/net8.0/SmartWardrobe.Domain.dll
+/Users/gleb/Projects/SmartWardrobe/src/SmartWardrobe.Domain/obj/Debug/net8.0/refint/SmartWardrobe.Domain.dll
+/Users/gleb/Projects/SmartWardrobe/src/SmartWardrobe.Domain/obj/Debug/net8.0/SmartWardrobe.Domain.pdb
+/Users/gleb/Projects/SmartWardrobe/src/SmartWardrobe.Domain/obj/Debug/net8.0/ref/SmartWardrobe.Domain.dll

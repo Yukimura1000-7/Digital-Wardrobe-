@@ -1,0 +1,6 @@
+{
+  "SmartWardrobe.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "\/Users\/gleb\/Projects\/SmartWardrobe\/src\/SmartWardrobe.API",
+  "SmartWardrobe.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "\/Users\/gleb\/Projects\/SmartWardrobe\/src\/SmartWardrobe.Application",
+  "SmartWardrobe.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "\/Users\/gleb\/Projects\/SmartWardrobe\/src\/SmartWardrobe.Domain",
+  "SmartWardrobe.Infrastructure, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "\/Users\/gleb\/Projects\/SmartWardrobe\/src\/SmartWardrobe.Infrastructure"
+}

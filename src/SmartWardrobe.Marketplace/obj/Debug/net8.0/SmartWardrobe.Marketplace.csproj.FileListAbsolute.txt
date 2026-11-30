@@ -1,0 +1,15 @@
+/Users/gleb/Projects/SmartWardrobe/src/SmartWardrobe.Marketplace/bin/Debug/net8.0/SmartWardrobe.Marketplace.deps.json
+/Users/gleb/Projects/SmartWardrobe/src/SmartWardrobe.Marketplace/bin/Debug/net8.0/SmartWardrobe.Marketplace.dll
+/Users/gleb/Projects/SmartWardrobe/src/SmartWardrobe.Marketplace/bin/Debug/net8.0/SmartWardrobe.Marketplace.pdb
+/Users/gleb/Projects/SmartWardrobe/src/SmartWardrobe.Marketplace/bin/Debug/net8.0/SmartWardrobe.Domain.dll
+/Users/gleb/Projects/SmartWardrobe/src/SmartWardrobe.Marketplace/bin/Debug/net8.0/SmartWardrobe.Domain.pdb
+/Users/gleb/Projects/SmartWardrobe/src/SmartWardrobe.Marketplace/obj/Debug/net8.0/SmartWardrobe.Marketplace.csproj.AssemblyReference.cache
+/Users/gleb/Projects/SmartWardrobe/src/SmartWardrobe.Marketplace/obj/Debug/net8.0/SmartWardrobe.Marketplace.GeneratedMSBuildEditorConfig.editorconfig
+/Users/gleb/Projects/SmartWardrobe/src/SmartWardrobe.Marketplace/obj/Debug/net8.0/SmartWardrobe.Marketplace.AssemblyInfoInputs.cache
+/Users/gleb/Projects/SmartWardrobe/src/SmartWardrobe.Marketplace/obj/Debug/net8.0/SmartWardrobe.Marketplace.AssemblyInfo.cs
+/Users/gleb/Projects/SmartWardrobe/src/SmartWardrobe.Marketplace/obj/Debug/net8.0/SmartWardrobe.Marketplace.csproj.CoreCompileInputs.cache
+/Users/gleb/Projects/SmartWardrobe/src/SmartWardrobe.Marketplace/obj/Debug/net8.0/SmartWar.634AF2EE.Up2Date
+/Users/gleb/Projects/SmartWardrobe/src/SmartWardrobe.Marketplace/obj/Debug/net8.0/SmartWardrobe.Marketplace.dll
+/Users/gleb/Projects/SmartWardrobe/src/SmartWardrobe.Marketplace/obj/Debug/net8.0/refint/SmartWardrobe.Marketplace.dll
+/Users/gleb/Projects/SmartWardrobe/src/SmartWardrobe.Marketplace/obj/Debug/net8.0/SmartWardrobe.Marketplace.pdb
+/Users/gleb/Projects/SmartWardrobe/src/SmartWardrobe.Marketplace/obj/Debug/net8.0/ref/SmartWardrobe.Marketplace.dll

@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "SmartWardrobe.Marketplace/1.0.0": {
+        "dependencies": {
+          "SmartWardrobe.Domain": "1.0.0"
+        },
+        "runtime": {
+          "SmartWardrobe.Marketplace.dll": {}
+        }
+      },
+      "SmartWardrobe.Domain/1.0.0": {
+        "runtime": {
+          "SmartWardrobe.Domain.dll": {
+            "assemblyVersion": "1.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "SmartWardrobe.Marketplace/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "SmartWardrobe.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
